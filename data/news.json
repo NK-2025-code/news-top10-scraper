@@ -1,104 +1,104 @@
 {
-  "generated_at": "2026-11-29T08:19:14.523117+00:00",
-  "total_articles": 416,
+  "generated_at": "2026-11-30T09:27:04.055312+00:00",
+  "total_articles": 429,
   "china": {
     "count": 10,
     "articles": [
       {
-        "title": "具身智能的终局玩家，可能不是机器人公司",
-        "link": "https://www.tmtpost.com/8221832.html",
+        "title": "【Fintech 周报】大额存单门槛下调至10万元；美国近两年规模最大银行破产案曝出",
+        "link": "https://www.tmtpost.com/8222669.html",
         "source": "钛媒体",
         "source_weight": 0.9,
         "category": "tech",
         "region": "china",
-        "published": "Sun, 29 Nov 2026 16:08:39 +0800",
-        "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
-        "fetch_time": "2026-11-29T08:17:03.293451",
-        "score": 0.632
+        "published": "Mon, 30 Nov 2026 13:25:05 +0800",
+        "summary": "中互金协会召开互联网助贷业务规范健康发展座谈会；甘肃金控董事长赵鹏被调查；三大行股票回购合计超4600亿元；兴业银行临门一脚终止九江银行定增；两家港险公司被黑；大家人寿、亦庄国投等在北京成立股权投资基金；蒋宁正式出任马上消费金融总经理；中银消费金融换帅；广州拉卡拉小贷获准注销小贷资质；小红书、支付宝加入华为乾崑生态；韩国加密货币账户数量超1100万；英国拟对稳定币收益免税。",
+        "fetch_time": "2026-11-30T09:24:52.357618",
+        "score": 0.526
       },
       {
-        "title": "大众汽车指控印度税务部门选择性执法，称奔驰、宝马等竞争对手也适用低关税进口零部件",
-        "link": "https://www.jiemian.com/article/15387090.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 29 Nov 2026 15:33:53 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p>11月29日，据报道，大众汽车向印度法院提交文件称，印度税务部门在汽车零部件进口关税问题上对其选择性执法，奔驰、宝马、起亚等竞争对手也采用类似方式，以10%的税率进口零部",
-        "fetch_time": "2026-11-29T08:19:04.680406",
-        "score": 0.572
-      },
-      {
-        "title": "历时20个月湘财并购大智慧终止，“券商 + 金融科技”重组折戟",
-        "link": "https://www.jiemian.com/article/15386488.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 29 Nov 2026 13:23:18 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260712/178382805382077400_a580x330.png\" /><p>在市场交投活跃的窗口期暂停新增客户，湘财股份损失的不仅是三个月开户量，更是行情红利下的份额扩张机会。</p>",
-        "fetch_time": "2026-11-29T08:19:04.680428",
-        "score": 0.527
-      },
-      {
-        "title": "上海口岸出入境人员数量突破4000万人次",
-        "link": "https://www.jiemian.com/article/15386970.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 29 Nov 2026 13:15:32 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p>上海边检总站消息，11月29日9时，今年上海口岸出入境人员突破4000万人次，较去年提前6天达到这一规模。</p>",
-        "fetch_time": "2026-11-29T08:19:04.680429",
-        "score": 0.522
-      },
-      {
-        "title": "巴勒斯坦：若条件允许愿将大选提前至2027年上半年",
-        "link": "https://www.jiemian.com/article/15387143.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 29 Nov 2026 16:11:20 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png\" /><p>当地时间11月29日，巴勒斯坦外交和侨民事务部发表声明说，巴方坚定致力于在2027年9月同步举行立法委员会选举和总统选举，重塑巴勒斯坦民主合法性并巩固国家机构与政治体制统",
-        "fetch_time": "2026-11-29T08:19:04.680385",
-        "score": 0.5
-      },
-      {
-        "title": "泽连斯基称愿沿当前战线停火并谈判",
-        "link": "https://www.jiemian.com/article/15387139.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 29 Nov 2026 15:55:54 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-11-29T08:19:04.680392",
-        "score": 0.5
-      },
-      {
-        "title": "MiniMax披露内部模型逆向评估结果：用Rust重写复杂闭源软件主要功能",
-        "link": "https://www.jiemian.com/article/15387137.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 29 Nov 2026 15:51:14 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-11-29T08:19:04.680394",
-        "score": 0.5
-      },
-      {
-        "title": "芒果台拿到了它的大芒果",
-        "link": "https://www.tmtpost.com/8221795.html",
+        "title": "造 HBM 的，开始给台积电交租",
+        "link": "https://www.tmtpost.com/8222469.html",
         "source": "钛媒体",
         "source_weight": 0.9,
         "category": "tech",
         "region": "china",
-        "published": "Sun, 29 Nov 2026 16:08:44 +0800",
-        "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
-        "fetch_time": "2026-11-29T08:17:03.293440",
-        "score": 0.49
+        "published": "Mon, 30 Nov 2026 12:01:00 +0800",
+        "summary": "过去二十年，存储的胜负看谁的 DRAM 做得好、谁扩产快。接下来几年，要看谁能在先进逻辑产线上排到队。",
+        "fetch_time": "2026-11-30T09:24:52.357638",
+        "score": 0.506
+      },
+      {
+        "title": "DeepSeek把大模型成本账摊到聊天框里",
+        "link": "https://www.tmtpost.com/8220874.html",
+        "source": "钛媒体",
+        "source_weight": 0.9,
+        "category": "tech",
+        "region": "china",
+        "published": "Mon, 30 Nov 2026 11:54:00 +0800",
+        "summary": "DeepSeek开始向C端用户展示对话算力成本账单。",
+        "fetch_time": "2026-11-30T09:24:52.357648",
+        "score": 0.506
+      },
+      {
+        "title": "奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启",
+        "link": "https://www.tmtpost.com/8220871.html",
+        "source": "钛媒体",
+        "source_weight": 0.9,
+        "category": "tech",
+        "region": "china",
+        "published": "Mon, 30 Nov 2026 11:28:00 +0800",
+        "summary": "欧洲开启“自动驾驶订阅时代”。",
+        "fetch_time": "2026-11-30T09:24:52.357660",
+        "score": 0.506
+      },
+      {
+        "title": "昂瑞微：拟1亿元-1.5亿元回购公司股份，回购价不超108.64元/股",
+        "link": "https://www.jiemian.com/article/15391602.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 30 Nov 2026 17:15:09 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220712/165760844893303600_a580x330.png\" /><p></p>",
+        "fetch_time": "2026-11-30T09:26:54.129520",
+        "score": 0.5
+      },
+      {
+        "title": "海南人工智能产业生态联合创新中心揭牌",
+        "link": "https://www.jiemian.com/article/15391588.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 30 Nov 2026 17:14:57 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p>11月30日，海南自贸港人工智能产业生态联合创新中心在海口揭牌。作为光合组织全国首个具备政产学研用对接功能的创新中心，平台将聚焦算力、技术、产业协同与应用落地，促进创新资",
+        "fetch_time": "2026-11-30T09:26:54.129528",
+        "score": 0.5
+      },
+      {
+        "title": "恒瑞医药磁共振对比剂HRS-9231注射液上市申请获受理",
+        "link": "https://www.jiemian.com/article/15391594.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 30 Nov 2026 17:14:03 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p>11月30日，恒瑞医药宣布，收到国家药品监督管理局下发的《受理通知书》，公司自主研发的1类创新药、大环状钆基磁共振对比剂HRS-9231注射液的上市许可申请获受理，适应症",
+        "fetch_time": "2026-11-30T09:26:54.129532",
+        "score": 0.5
+      },
+      {
+        "title": "泡泡玛特：今日耗资5865.28万港元回购42万股股份",
+        "link": "https://www.jiemian.com/article/15391584.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 30 Nov 2026 17:11:31 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220712/165760844893303600_a580x330.png\" /><p>11月30日，泡泡玛特在港交所公告，今日耗资5865.28万港元回购42万股股份，回购价格区间为每股138.2港元-140.7港元，本次回购股份拟用于注销。</p>",
+        "fetch_time": "2026-11-30T09:26:54.129535",
+        "score": 0.5
       },
       {
         "title": "学习卡丨“人不负青山，青山定不负人”",
@@ -109,7 +109,7 @@
         "region": "china",
         "published": "2025-06-05",
         "summary": "<p style=\"text-indent: 2em;\">生态环境是关系党的使命宗旨的重大政治问题，也是关系民生的重大社会问题。</p> <p style=\"text-indent: 2em;\">习近平总书记多次指出，必须站在中华民族永续发展根本大计的高度，尊重自然、顺应自然、保护自然，建设人与自然和谐共生的现代化，建设望得见山、看得见水、记得住乡愁的美丽中国。</p> <p style=\"tex",
-        "fetch_time": "2026-11-29T08:19:09.218654",
+        "fetch_time": "2026-11-30T09:26:58.271278",
         "score": 0.23
       },
       {
@@ -121,7 +121,7 @@
         "region": "china",
         "published": "2025-06-05",
         "summary": "<p style=\"text-indent: 2em;\">大美中国，江山如画。</p> <p style=\"text-indent: 2em;\">党的十八大以来，习近平总书记的考察足迹遍及神州大地。祁连山麓、坝上林海，秦岭深处、黄河之滨，总书记在大江奔涌处谋划千秋大计，在山川锦绣间擘画生态蓝图。一系列重要论述，为新时代生态文明建设提供了根本遵循和行动指南。</p> <p style=\"text-a",
-        "fetch_time": "2026-11-29T08:19:09.218664",
+        "fetch_time": "2026-11-30T09:26:58.271289",
         "score": 0.23
       }
     ]
@@ -130,76 +130,88 @@
     "count": 10,
     "articles": [
       {
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "source": "TechCrunch",
-        "source_weight": 1.0,
-        "category": "tech",
-        "region": "global",
-        "published": "Sat, 28 Nov 2026 17:46:47 +0000",
-        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "fetch_time": "2026-11-29T08:19:10.662266",
-        "score": 0.507
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch",
-        "source_weight": 1.0,
-        "category": "tech",
-        "region": "global",
-        "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "fetch_time": "2026-11-29T08:19:10.662264",
-        "score": 0.499
-      },
-      {
-        "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
+        "title": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-backed-ai-chip-designer-mediatek-seeks-1-4-billion-loan",
         "source": "Bloomberg Tech",
         "source_weight": 1.0,
         "category": "business",
         "region": "global",
-        "published": "Sat, 28 Nov 2026 09:38:43 GMT",
-        "summary": "Thailand is set to issue a ban on Monday on exports of chemicals used in rare-earth mining in Myanmar, after elevated arsenic levels in rivers in the north raised a public health alarm.",
-        "fetch_time": "2026-11-29T08:19:14.209225",
-        "score": 0.494
+        "published": "Mon, 30 Nov 2026 09:02:55 GMT",
+        "summary": "MediaTek Inc. is in talks with banks for a syndicated loan of around NT$45 billion ($1.4 billion), according to people familiar with the matter, as Taiwan’s largest semiconductor designer steps up its",
+        "fetch_time": "2026-11-30T09:27:03.694218",
+        "score": 0.588
       },
       {
-        "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-        "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-        "source": "The Guardian",
-        "source_weight": 0.9,
-        "category": "politics",
-        "region": "global",
-        "published": "Sun, 29 Nov 2026 04:00:04 GMT",
-        "summary": "<p>The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands</p><p><a href=\"https://www.theguardian.com/world/rodrigo-du",
-        "fetch_time": "2026-11-29T08:19:12.603315",
-        "score": 0.485
-      },
-      {
-        "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-        "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
-        "source": "The Guardian",
-        "source_weight": 0.9,
-        "category": "politics",
-        "region": "global",
-        "published": "Sun, 29 Nov 2026 06:15:54 GMT",
-        "summary": "<p>Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote</p><ul><li><p><a href=\"https://www.theguardian.com",
-        "fetch_time": "2026-11-29T08:19:12.603324",
-        "score": 0.485
-      },
-      {
-        "title": "Walmart Leans on Value and AI for Holidays",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
+        "title": "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
         "source": "Bloomberg Tech",
         "source_weight": 1.0,
         "category": "business",
         "region": "global",
-        "published": "Sat, 28 Nov 2026 12:53:54 GMT",
-        "summary": "Walmart says shoppers remain resilient but are being thoughtful about holiday spending, seeking value on everything from meals and toys to fashion and beauty. On Bloomberg This Weekend, Walmart Chief ",
-        "fetch_time": "2026-11-29T08:19:14.209221",
-        "score": 0.425
+        "published": "Mon, 30 Nov 2026 07:23:28 GMT",
+        "summary": "Samsung Electronics Co. is preparing to unveil its first humanoid robot as early as the CES technology show in January, marking its entry into a hot area of AI development, according to a person famil",
+        "fetch_time": "2026-11-30T09:27:03.694237",
+        "score": 0.559
+      },
+      {
+        "title": "Hear the eerily human AI bots cold calling Australians about their super",
+        "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+        "source": "The Guardian",
+        "source_weight": 0.9,
+        "category": "politics",
+        "region": "global",
+        "published": "Mon, 30 Nov 2026 06:00:30 GMT",
+        "summary": "<p>Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’</p><ul><li><p>Get our <a href=\"https://www.thegua",
+        "fetch_time": "2026-11-30T09:27:02.346644",
+        "score": 0.539
+      },
+      {
+        "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+        "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+        "source": "The Guardian",
+        "source_weight": 0.9,
+        "category": "politics",
+        "region": "global",
+        "published": "Mon, 30 Nov 2026 05:00:30 GMT",
+        "summary": "<p>Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people</p><p>The US and the Unit",
+        "fetch_time": "2026-11-30T09:27:02.346570",
+        "score": 0.534
+      },
+      {
+        "title": "AWS Launches Quick Docs, Sheets and Slides",
+        "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+        "source": "Hacker News",
+        "source_weight": 0.95,
+        "category": "tech",
+        "region": "global",
+        "published": "Mon, 30 Nov 2026 09:02:38 +0000",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50697450\">Comments</a>",
+        "fetch_time": "2026-11-30T09:27:00.202394",
+        "score": 0.52
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "source": "Hacker News",
+        "source_weight": 0.95,
+        "category": "tech",
+        "region": "global",
+        "published": "Sun, 29 Nov 2026 19:54:02 +0000",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50691466\">Comments</a>",
+        "fetch_time": "2026-11-30T09:27:00.202397",
+        "score": 0.479
+      },
+      {
+        "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+        "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+        "source": "FreightWaves",
+        "source_weight": 0.95,
+        "category": "supply_chain",
+        "region": "global",
+        "published": "Sun, 29 Nov 2026 12:00:00 +0000",
+        "summary": "<p>Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from China.</p>\n<p>The post <a href=\"https://www.freig",
+        "fetch_time": "2026-11-30T09:27:00.949835",
+        "score": 0.415
       },
       {
         "title": "Managing frontier AI risk: From training to deployment",
@@ -210,7 +222,7 @@
         "region": "global",
         "published": "Wed, 18 Nov 2026 06:00:00 GMT",
         "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-        "fetch_time": "2026-11-29T08:19:13.273547",
+        "fetch_time": "2026-11-30T09:27:03.188733",
         "score": 0.354
       },
       {
@@ -222,20 +234,8 @@
         "region": "global",
         "published": "Mon, 23 Nov 2026 14:35:03 +0000",
         "summary": "<p>Trans-Pacific container rates fell in the week to November 19, but remained sharply above year-earlier levels, according to Xeneta.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/asia-u",
-        "fetch_time": "2026-11-29T08:19:11.715804",
+        "fetch_time": "2026-11-30T09:27:00.949956",
         "score": 0.344
-      },
-      {
-        "title": "Asia-US West Coast container spot rates fall below $8,000 as US avoids LA-Long Beach port strike",
-        "link": "https://www.freightwaves.com/news/asia-us-west-coast-container-spot-rates-fall-below-8000-as-us-avoids-la-long-beach-port-strike",
-        "source": "FreightWaves",
-        "source_weight": 0.95,
-        "category": "supply_chain",
-        "region": "global",
-        "published": "Wed, 25 Nov 2026 17:18:32 +0000",
-        "summary": "<p>Trans-Pacific spot rates are slipping from peak-season highs after a tentative LA-Long Beach port labor deal. Trade-policy uncertainty and carrier capacity cuts could still keep prices elevated.</p",
-        "fetch_time": "2026-11-29T08:19:11.715754",
-        "score": 0.34
       },
       {
         "title": "OpenAI and Cisco introduce Shirudo",
@@ -246,7 +246,7 @@
         "region": "global",
         "published": "Mon, 23 Nov 2026 21:20:00 GMT",
         "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-        "fetch_time": "2026-11-29T08:19:13.273519",
+        "fetch_time": "2026-11-30T09:27:03.188673",
         "score": 0.318
       }
     ]

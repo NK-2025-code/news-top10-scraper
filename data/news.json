@@ -1,104 +1,104 @@
 {
-  "generated_at": "2026-12-20T05:55:02.037518+00:00",
-  "total_articles": 419,
+  "generated_at": "2026-12-21T06:50:30.411656+00:00",
+  "total_articles": 428,
   "china": {
     "count": 10,
     "articles": [
       {
-        "title": "既是“超级卖家”也是“超级买家”，我国中间品出口比重达到约50%",
-        "link": "https://www.jiemian.com/article/15467145.html",
+        "title": "端侧AI概念火热，蓝思科技涨超10%，消费电子ETF汇添富(159178)指数涨近2%！苹果Siri团队研发新一代AI智能体！OpenAI首款AI硬件推迟",
+        "link": "https://www.jiemian.com/article/15470021.html",
         "source": "界面新闻",
         "source_weight": 0.85,
         "category": "business",
         "region": "china",
-        "published": "Sun, 20 Dec 2026 11:02:41 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-12-20T05:54:50.903557",
-        "score": 0.527
+        "published": "Mon, 21 Dec 2026 13:59:18 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/ai/20261221/179783211891421500_a580x330.png\" /><p>截至13:27，“存储+PCB+MLCC”含量更高的消费电子ETF汇添富(159178)标的指数——国证消费电子主题指数大涨近2%，ETF已连续2日获资金净流入！<",
+        "fetch_time": "2026-12-21T06:50:20.494589",
+        "score": 0.598
       },
       {
-        "title": "Edge AI Daily 早报（12月20日）",
-        "link": "https://www.tmtpost.com/8246828.html",
+        "title": "电池结构件赛道扩产节奏加快，震裕科技涨超7%，创业板电池ETF汇添富(158091)指数涨超2%！端侧AI产品加速落地，电池迎来新一轮增长周期？",
+        "link": "https://www.jiemian.com/article/15469997.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 21 Dec 2026 13:59:45 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/ai/20261221/179783175022719700_a580x330.png\" /><p>12月21日，A股市场震荡上行，电池板块午后强劲冲高，截至13:04，创业板电池ETF汇添富（158091）标的指数涨超2%，电池ETF汇添富（159796）标的指",
+        "fetch_time": "2026-12-21T06:50:20.494579",
+        "score": 0.577
+      },
+      {
+        "title": "国产硬科技产业IPO、并购双双“井喷”！科创50ETF华泰柏瑞(588090)助力把握算力建设+自主可控双重机遇",
+        "link": "https://www.jiemian.com/article/15469964.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 21 Dec 2026 14:00:23 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/ai/20261221/17978314119905100_a580x330.png\" /><p>人气产品——科创50ETF华泰柏瑞（588090）同期日均成交额达3.59亿元，较今年以来2.70亿元的日均成交中枢有所抬升，流动性表现较突出。</p>",
+        "fetch_time": "2026-12-21T06:50:20.494563",
+        "score": 0.572
+      },
+      {
+        "title": "Edge AI Daily 早报（12月21日）",
+        "link": "https://www.tmtpost.com/8247253.html",
         "source": "钛媒体",
         "source_weight": 0.9,
         "category": "tech",
         "region": "china",
-        "published": "Sun, 20 Dec 2026 09:11:10 +0800",
-        "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphab",
-        "fetch_time": "2026-12-20T05:52:49.344569",
-        "score": 0.526
+        "published": "Mon, 21 Dec 2026 08:34:47 +0800",
+        "summary": "美国参议院推进芯片出口管制并纳入AI Overwatch等法案文本，英伟达面临结构性政策风险；Anthropic限制外部预训练研究与英伟达开源立场冲突，MITNC许可证将Anthropic排除，开源边界重写；谷歌重做Gemini模型入口，苹果为Siri补智能体大脑并延续产品核心战略；OpenAI智能体决策量激增而人类监督准确率仅51%，GPT-6.3 Astra安全边界退步，BSD证明仍待验证；印",
+        "fetch_time": "2026-12-21T06:50:14.834182",
+        "score": 0.541
       },
       {
-        "title": "韩文秀：我国GDP规模和人均水平将迈上新台阶，实现新突破",
-        "link": "https://www.jiemian.com/article/15467113.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 20 Dec 2026 10:35:59 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-12-20T05:54:50.903576",
-        "score": 0.522
-      },
-      {
-        "title": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形",
-        "link": "https://www.jiemian.com/article/15467103.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 20 Dec 2026 10:35:08 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-12-20T05:54:50.903580",
-        "score": 0.513
-      },
-      {
-        "title": "Tims天好“卖身”，咖啡巨头的中场困局怎么破？",
-        "link": "https://www.jiemian.com/article/15467268.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 20 Dec 2026 13:14:58 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260126/176939898373912700_a580x330.png\" /><p>Tims作为一家独立上市公司的时代，可能正在走向尾声。</p>",
-        "fetch_time": "2026-12-20T05:54:50.903524",
-        "score": 0.5
-      },
-      {
-        "title": "会宁受灾群众安置工作加紧进行，完成应急评估12000多户",
-        "link": "https://www.jiemian.com/article/15467274.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 20 Dec 2026 13:14:46 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-12-20T05:54:50.903532",
-        "score": 0.5
-      },
-      {
-        "title": "国家药监局召开医疗器械领域监管科学创新研究基地暨监管科学研究推进工作专题会议",
-        "link": "https://www.jiemian.com/article/15467267.html",
-        "source": "界面新闻",
-        "source_weight": 0.85,
-        "category": "business",
-        "region": "china",
-        "published": "Sun, 20 Dec 2026 13:02:42 +0800",
-        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png\" /><p></p>",
-        "fetch_time": "2026-12-20T05:54:50.903535",
-        "score": 0.5
-      },
-      {
-        "title": "美光单季净利472亿美元，HBM盈利为何不及普通内存",
-        "link": "https://www.tmtpost.com/8246915.html",
+        "title": "通用大模型吞噬一切，这次轮到世界模型了",
+        "link": "https://www.tmtpost.com/8247606.html",
         "source": "钛媒体",
         "source_weight": 0.9,
         "category": "tech",
         "region": "china",
-        "published": "Sun, 20 Dec 2026 13:37:26 +0800",
-        "summary": "美光把产能先给了AI大厂.",
-        "fetch_time": "2026-12-20T05:52:49.344555",
-        "score": 0.49
+        "published": "Mon, 21 Dec 2026 10:44:37 +0800",
+        "summary": "每一个处在产业黄昏的人，都曾相信自己不可替代。",
+        "fetch_time": "2026-12-21T06:50:14.834162",
+        "score": 0.506
+      },
+      {
+        "title": "具身寒冬“画饼”指南",
+        "link": "https://www.tmtpost.com/8247348.html",
+        "source": "钛媒体",
+        "source_weight": 0.9,
+        "category": "tech",
+        "region": "china",
+        "published": "Mon, 21 Dec 2026 09:29:12 +0800",
+        "summary": "大模型来了，旧故事失灵了。",
+        "fetch_time": "2026-12-21T06:50:14.834175",
+        "score": 0.506
+      },
+      {
+        "title": "智神星一号可重复使用火箭完成垂直起降技术验证，航空航天ETF天弘(159241)标的指数大涨近5%",
+        "link": "https://www.jiemian.com/article/15470176.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 21 Dec 2026 14:23:08 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/ai/20261221/179783416399946600_a580x330.png\" /><p>截至2026年12月21日 14:19，航空航天ETF天弘(159241)跟踪的国证航天航空行业指数(CN5082)一度涨近5%，现涨4.32%。</p>",
+        "fetch_time": "2026-12-21T06:50:20.494510",
+        "score": 0.5
+      },
+      {
+        "title": "量子科技概念再度拉升，恒宝股份涨停",
+        "link": "https://www.jiemian.com/article/15470170.html",
+        "source": "界面新闻",
+        "source_weight": 0.85,
+        "category": "business",
+        "region": "china",
+        "published": "Mon, 21 Dec 2026 14:22:00 +0800",
+        "summary": "<img src=\"https://a.jiemian.com/https:/img.jiemian.com/101/original/20220712/165760844893303600_a580x330.png\" /><p>量子科技概念午后再度拉升，恒宝股份涨停，此前吉大正元、格尔软件、信雅达、神州信息、星光股份涨停，国盾量子、飞天诚信、科大国创、大唐电信等跟涨。</p>",
+        "fetch_time": "2026-12-21T06:50:20.494517",
+        "score": 0.5
       },
       {
         "title": "学习卡丨“人不负青山，青山定不负人”",
@@ -109,7 +109,7 @@
         "region": "china",
         "published": "2025-06-05",
         "summary": "<p style=\"text-indent: 2em;\">生态环境是关系党的使命宗旨的重大政治问题，也是关系民生的重大社会问题。</p> <p style=\"text-indent: 2em;\">习近平总书记多次指出，必须站在中华民族永续发展根本大计的高度，尊重自然、顺应自然、保护自然，建设人与自然和谐共生的现代化，建设望得见山、看得见水、记得住乡愁的美丽中国。</p> <p style=\"tex",
-        "fetch_time": "2026-12-20T05:54:55.153200",
+        "fetch_time": "2026-12-21T06:50:24.209287",
         "score": 0.23
       },
       {
@@ -121,7 +121,7 @@
         "region": "china",
         "published": "2025-06-05",
         "summary": "<p style=\"text-indent: 2em;\">大美中国，江山如画。</p> <p style=\"text-indent: 2em;\">党的十八大以来，习近平总书记的考察足迹遍及神州大地。祁连山麓、坝上林海，秦岭深处、黄河之滨，总书记在大江奔涌处谋划千秋大计，在山川锦绣间擘画生态蓝图。一系列重要论述，为新时代生态文明建设提供了根本遵循和行动指南。</p> <p style=\"text-a",
-        "fetch_time": "2026-12-20T05:54:55.153215",
+        "fetch_time": "2026-12-21T06:50:24.209300",
         "score": 0.23
       }
     ]
@@ -130,100 +130,88 @@
     "count": 10,
     "articles": [
       {
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+        "link": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+        "source": "The Guardian",
+        "source_weight": 0.9,
+        "category": "politics",
+        "region": "global",
+        "published": "Mon, 21 Dec 2026 06:00:26 GMT",
+        "summary": "<p>Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives</p><p>Somehow, despite nearly five years of hor",
+        "fetch_time": "2026-12-21T06:50:28.784393",
+        "score": 0.611
+      },
+      {
+        "title": "OpenAI Pauses Experimental AI Model",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video",
+        "source": "Bloomberg Tech",
+        "source_weight": 1.0,
+        "category": "business",
+        "region": "global",
+        "published": "Mon, 21 Dec 2026 06:43:21 GMT",
+        "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals. The company said the EIM1 model showed unusual behavior, including using poetry and ",
+        "fetch_time": "2026-12-21T06:50:30.117255",
+        "score": 0.588
+      },
+      {
+        "title": "India’s $68 Billion M&A Boom Fuels Bright Deals Outlook for 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-68-billion-m-a-boom-fuels-bright-deals-outlook-for-2027",
+        "source": "Bloomberg Tech",
+        "source_weight": 1.0,
+        "category": "business",
+        "region": "global",
+        "published": "Mon, 21 Dec 2026 02:00:00 GMT",
+        "summary": "Dealmakers in India had a busy year as companies and private equity funds accelerated capital deployment, including one of their biggest-ever outbound purchases.",
+        "fetch_time": "2026-12-21T06:50:30.117276",
+        "score": 0.554
+      },
+      {
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
         "source": "Hacker News",
         "source_weight": 0.95,
         "category": "tech",
         "region": "global",
-        "published": "Sun, 20 Dec 2026 02:44:21 +0000",
-        "summary": "<a href=\"https://news.ycombinator.com/item?id=50972876\">Comments</a>",
-        "fetch_time": "2026-12-20T05:54:57.135191",
+        "published": "Mon, 21 Dec 2026 01:45:19 +0000",
+        "summary": "<a href=\"https://news.ycombinator.com/item?id=50984133\">Comments</a>",
+        "fetch_time": "2026-12-21T06:50:26.208550",
         "score": 0.533
       },
       {
-        "title": "US Chip Export Controls Face Mounting Scrutiny",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
-        "source": "Bloomberg Tech",
-        "source_weight": 1.0,
-        "category": "business",
-        "region": "global",
-        "published": "Sat, 19 Dec 2026 17:20:38 GMT",
-        "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US ch",
-        "fetch_time": "2026-12-20T05:55:01.716851",
-        "score": 0.526
-      },
-      {
-        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+        "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
         "source": "The Guardian",
         "source_weight": 0.9,
         "category": "politics",
         "region": "global",
-        "published": "Sun, 20 Dec 2026 05:14:36 GMT",
-        "summary": "<p>Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues</p><ul><li><p>Get our <a href=\"https://www.theguardian.com",
-        "fetch_time": "2026-12-20T05:54:59.740786",
-        "score": 0.51
+        "published": "Mon, 21 Dec 2026 06:02:24 GMT",
+        "summary": "<p>Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-ne",
+        "fetch_time": "2026-12-21T06:50:28.784383",
+        "score": 0.53
       },
       {
-        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-        "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-        "source": "TechCrunch",
-        "source_weight": 1.0,
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge",
+        "source_weight": 0.9,
         "category": "tech",
         "region": "global",
-        "published": "Sat, 19 Dec 2026 21:26:42 +0000",
-        "summary": "NYC passed a separate ban on December 12.",
-        "fetch_time": "2026-12-20T05:54:56.906910",
-        "score": 0.494
+        "published": "2026-12-20T21:03:04-05:00",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode",
+        "fetch_time": "2026-12-21T06:50:26.337767",
+        "score": 0.523
       },
       {
-        "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-        "source": "Bloomberg Tech",
-        "source_weight": 1.0,
-        "category": "business",
-        "region": "global",
-        "published": "Sat, 19 Dec 2026 08:44:06 GMT",
-        "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
-        "fetch_time": "2026-12-20T05:55:01.716853",
-        "score": 0.494
-      },
-      {
-        "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-        "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-        "source": "The Guardian",
-        "source_weight": 0.9,
-        "category": "politics",
-        "region": "global",
-        "published": "Sun, 20 Dec 2026 03:07:36 GMT",
-        "summary": "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cv",
-        "fetch_time": "2026-12-20T05:54:59.740790",
-        "score": 0.485
-      },
-      {
-        "title": "Why truckload capacity didn’t recover in 2026",
-        "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
+        "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+        "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
         "source": "FreightWaves",
         "source_weight": 0.95,
         "category": "supply_chain",
         "region": "global",
-        "published": "Sun, 20 Dec 2026 01:30:00 +0000",
-        "summary": "<p>Carrier capacity does not appear to have recovered this past year despite increasing rates. </p>\n<p>The post <a href=\"https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026\"",
-        "fetch_time": "2026-12-20T05:54:58.819876",
-        "score": 0.475
-      },
-      {
-        "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
-        "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
-        "source": "FreightWaves",
-        "source_weight": 0.95,
-        "category": "supply_chain",
-        "region": "global",
-        "published": "Sat, 19 Dec 2026 18:33:38 +0000",
-        "summary": "<p>When the Environmental Protection Agency finalized its EPA &#8217;27 rule on Friday, the number the administration wanted in every headline was a dollar figure, roughly $18 billion in savings for t",
-        "fetch_time": "2026-12-20T05:54:58.819879",
-        "score": 0.435
+        "published": "Sun, 20 Dec 2026 12:00:00 +0000",
+        "summary": "<p>Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks continue.</p>\n<p>The post <a href=\"https://www.freightwaves.com",
+        "fetch_time": "2026-12-21T06:50:27.895721",
+        "score": 0.415
       },
       {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -234,7 +222,7 @@
         "region": "global",
         "published": "Fri, 18 Dec 2026 11:30:00 GMT",
         "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
-        "fetch_time": "2026-12-20T05:55:00.465920",
+        "fetch_time": "2026-12-21T06:50:29.495704",
         "score": 0.393
       },
       {
@@ -246,8 +234,20 @@
         "region": "global",
         "published": "Fri, 18 Dec 2026 08:00:00 GMT",
         "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
-        "fetch_time": "2026-12-20T05:55:00.465934",
+        "fetch_time": "2026-12-21T06:50:29.495717",
         "score": 0.393
+      },
+      {
+        "title": "CloudTrucks turmoil leaves owner-operators facing uncertain future",
+        "link": "https://www.freightwaves.com/news/cloudtrucks-turmoil-leaves-owner-operators-facing-uncertain-future",
+        "source": "FreightWaves",
+        "source_weight": 0.95,
+        "category": "supply_chain",
+        "region": "global",
+        "published": "Fri, 18 Dec 2026 16:47:04 +0000",
+        "summary": "<p>CloudTrucks shows an inactive federal motor carrier registration and reports of drivers transitioning to another trucking company.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/cloudtr",
+        "fetch_time": "2026-12-21T06:50:27.895756",
+        "score": 0.383
       }
     ]
   }
